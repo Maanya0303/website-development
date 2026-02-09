@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!---informs the-->
+<html lang=""en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seller|Mywebsite</title>
+    <style>
+        header{
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: rgb(150, 166, 235);
+            padding:20px;
+            margin: 0;
+        }
+        form{
+
+            background: rgb(156, 197, 241);
+            padding:20px ;
+            border: 2px solid;
+            width: 60%;
+            margin: auto;
+        }
+        footer{
+            background-color:rgb(178, 213, 243) ;
+        }
+        main{
+            background-color: rgb(250, 250, 192);
+        }
+        li{
+            text-align: center;
+            display: inline-block;
+            color: black;
+        }
+    </style>
+    <link href="link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+        <h1>Supplier Registration</h1>
+        <br>
+    </header>
+    <main>
+        <section>
+            <h2>Commission</h2>
+            <div>
+                <table border="1" width="100%">
+            <thread>
+                <tr>
+                    <th>Plan Name</th>
+                    <th>Monthly Fee</th>
+                    <th>Commission</th>
+                </tr>
+            </thread>
+            <tbody>
+                <tr>
+                    <td>Pro Seller</td>
+                    <td>Free</td>
+                    <td>10%</td>
+                </tr>
+                <tr>
+                    <td>Pro Seller</td>
+                    <td>$99/mo</td>
+                    <td>5%</td>
+                </tr>
+            </tbody>
+            </table>
+            </div>
+        </section>
+        <section>
+            <h2>Regidtration Form</h2>
+            <form action="#" method="POST">
+               <div>
+                    <lable for="sname">Seller name:</lable>
+                    <input type="name" id="sname" 
+                    name="seller_name"
+                    placeholder="e.g. Your Company Name" requirede>
+                </div>
+                <br> 
+                <div>
+                    <lable for="sname">Seller Email:</lable>
+                    <input type="email" id="sname" 
+                    name="seller_email"
+                    placeholder="e.g. Your@Company.com" requirede>
+                </div>
+                <br>
+                <div>
+                    <lable for="sname">Seller Password:</lable>
+                    <input type="password" id="sname" 
+                    name="seller_password"
+                    placeholder="XXXXXX" requirede>
+                </div>
+                <br>
+                <div>
+                    <lable for="Category">Main Category</lable>
+                    <select id="Category" name="Category">
+                        <option value="electonics">Electronics</option>
+                        <option value="fasion">Fasion</option>
+                        <option value="books">Books</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <p>Choose Plan</p>
+                    <input type="radio" id="p1" name="plan" value="star"
+                    <lable for="p1">Starter</lable>
+                    <input type="radio" id="p1" name="plan" value="star"
+                    <lable for="p1">Pro</lable>
+                    
+                </div>
+                <br>
+                <button type="Submit">Create Account</button>
+            </form>
+        </section>
+
+    </main>
+    <br>
+    <footer>
+        <p>India &copy My Websites</p>
+        <br>
+        <ul>
+            <li><a href="#Privacy">Privacy</a></li>
+            <li><a href="#Term">Term</a></li>
+            <li><a href="#Settings">Settings</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

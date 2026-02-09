@@ -1,0 +1,111 @@
+.{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 2;
+    background-color: cornflowerblue;
+    color: blueviolet;
+
+}
+
+header{
+    background-color: darkgrey;
+    color: beige;
+    text-align: center;
+    padding-top: 15px;
+
+
+}
+header nav{
+    background-color:rgb(106, 146, 219);
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+header nav ul li{
+    display: inline;
+    margin-left: 10px;
+}
+header nav ul li a:hover{
+    color: hsl(22, 97%, 66%);
+    text-decoration: underline;
+    border-style: border;
+}
+#hero{
+    background-color: antiquewhite;
+    color: white;
+    padding: 50px 20px 50px 20px;
+    text-align: center;
+    background-image: url;
+    background-blend-mode: multiply;
+    background-size: cover;
+}
+
+#hero p{
+    font-size: x-small;
+}
+
+#header button{
+    background-color: yellow;
+    padding: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+#hero button:hover{
+    background-color: white
+    font-weight: bold;
+}
+
+main{
+    background-color: whitesmoke;
+}
+
+#featured-product{
+    font-size: 0.5rem;
+    margin-top: 10ps;
+}
+
+#featured-proudct .discount-product{
+    font-size: 0.5rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 5px;
+    display: inline-block;
+    background-color: azure;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+.discounted-product{
+    font-size: 1.5rem;
+}
+
+#hero{}
+
+main .discount-product{}
+
+#sign-up{
+    text-align: center;
+}
+#sign-up  button{
+    font-size: larger;
+    background-color: beige;
+
+}
+footer{
+    background-color: darkgrey;
+    text-align: center;
+}
+footer ul{
+
+}
+
